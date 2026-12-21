@@ -1,4 +1,4 @@
-The portfolio covers six Saskatchewan cities. Select a marker to see its project count, SPI and CPI.
+The portfolio covers six Saskatchewan cities. Select a marker to see its project count, SPI and CPI. Regina and Moose Jaw are close together, so zoom in to split them.
 
 ```geojson
 {
